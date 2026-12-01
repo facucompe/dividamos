@@ -956,6 +956,22 @@
             "kiki"
           ],
           "date": "2026-12-01T19:16:54.309Z"
+        },
+        {
+          "id": "1796152653646",
+          "description": "bebestibles",
+          "amount": 13150,
+          "paidBy": "andy",
+          "participants": [
+            "mir",
+            "flor",
+            "facu",
+            "mati",
+            "migue",
+            "andy",
+            "kiki"
+          ],
+          "date": "2026-12-01T19:17:33.646Z"
         }
       ],
       "createdAt": "2026-12-01T19:16:03.632Z"
