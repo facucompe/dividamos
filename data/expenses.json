@@ -927,7 +927,14 @@
         }
       ],
       "createdAt": "2026-11-02T15:02:20.012Z"
+    },
+    {
+      "id": "1796152563632",
+      "name": "asado amigo invicible",
+      "friends": [],
+      "expenses": [],
+      "createdAt": "2026-12-01T19:16:03.632Z"
     }
   ],
-  "activeGroupId": "1783005084229"
+  "activeGroupId": "1796152563632"
 }
