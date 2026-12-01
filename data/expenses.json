@@ -972,6 +972,22 @@
             "kiki"
           ],
           "date": "2026-12-01T19:17:33.646Z"
+        },
+        {
+          "id": "1796154074365",
+          "description": "Bebida papas y postre ",
+          "amount": 50000,
+          "paidBy": "flor",
+          "participants": [
+            "mir",
+            "flor",
+            "facu",
+            "mati",
+            "migue",
+            "andy",
+            "kiki"
+          ],
+          "date": "2026-12-01T19:41:14.365Z"
         }
       ],
       "createdAt": "2026-12-01T19:16:03.632Z"
