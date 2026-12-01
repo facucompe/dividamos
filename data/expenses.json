@@ -940,7 +940,24 @@
         "andy",
         "kiki"
       ],
-      "expenses": [],
+      "expenses": [
+        {
+          "id": "1796152614309",
+          "description": "Carne + carbon",
+          "amount": 130000,
+          "paidBy": "facu",
+          "participants": [
+            "mir",
+            "flor",
+            "facu",
+            "mati",
+            "migue",
+            "andy",
+            "kiki"
+          ],
+          "date": "2026-12-01T19:16:54.309Z"
+        }
+      ],
       "createdAt": "2026-12-01T19:16:03.632Z"
     }
   ],
